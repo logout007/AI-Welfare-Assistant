@@ -69,3 +69,4 @@ This tests scenario prompts (e.g. self-harm risk, visa inquiries, vague inputs, 
 > *In two or three sentences a non-technical colleague would understand, explain how your assistant decides what to answer itself and what to escalate.*
 
 "The assistant acts like an automated receptionist that listens to what a student needs. If the request is simple—like finding past exam papers or resetting a password—it answers directly using our official handbook. However, if the student mentions a safety risk, an immigration issue, or a complex financial situation, the assistant immediately forwards the conversation to our human support team to ensure the student gets proper care."
+# AI-Welfare-Assistant
